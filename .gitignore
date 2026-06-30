@@ -1,0 +1,4 @@
+# Bookkeeper
+__pycache__/
+*.db
+*.pyc
